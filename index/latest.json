@@ -1,10 +1,10 @@
 {
   "schema": "msds.snapshot_index_latest.v1",
-  "updated_at_utc": "2026-12-14T01:30:30Z",
-  "uogw_latest_date": "2026-12-14",
-  "gir_latest_date": "2026-12-14",
-  "uogw_path": "catalog/uogw/2026-12-14/",
-  "gir_path": "catalog/gir/2026-12-14/",
+  "updated_at_utc": "2026-12-15T07:14:18Z",
+  "uogw_latest_date": "2026-12-15",
+  "gir_latest_date": "2026-12-15",
+  "uogw_path": "catalog/uogw/2026-12-15/",
+  "gir_path": "catalog/gir/2026-12-15/",
   "uogw_files_ok": 6,
   "gir_files_ok": 9
 }
