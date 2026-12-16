@@ -1,7 +1,7 @@
 {
   "schema": "msds.snapshot_day.v1",
   "date_utc": "2026-12-16",
-  "ingested_at_utc": "2026-12-16T04:37:14Z",
+  "ingested_at_utc": "2026-12-16T19:44:28Z",
   "sources": {
     "uogw": {
       "repo": "Midwest-Stratospheric/Unified-Open-Global-Weather",

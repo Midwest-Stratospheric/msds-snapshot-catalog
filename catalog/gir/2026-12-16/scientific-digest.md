@@ -1,11 +1,11 @@
 # GIR Scientific Features Digest — 2026-12-16
 
-Generated: 2026-12-16T02:00:04Z
+Generated: 2026-12-16T16:47:57Z
 
 ## 1. Quality scorecard
 
-- Grade: **A** (composite 100.0)
-- Completeness: 100.0% (15/15)
+- Grade: **A** (composite 97.0)
+- Completeness: 93.3% (14/15)
 - Freshness: fresh (0.0 h)
 - Integrity: 100.0%
 
@@ -20,7 +20,7 @@ Generated: 2026-12-16T02:00:04Z
 - **hazards_alerts**: 5/5 ok (100.0%)
 - **atmosphere_anomalies**: 1/1 ok (100.0%)
 - **eo_imagery**: 2/2 ok (100.0%)
-- **defense_open**: 7/7 ok (100.0%)
+- **defense_open**: 6/7 ok (85.7%)
 
 ## 4. FAIR package card
 
