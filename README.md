@@ -9,9 +9,9 @@
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## Design
 
@@ -48,9 +48,9 @@ index/
 
 ## Collaboration
 
-Researchers who need a stable, dated history of UOGW packages for reproducible work are welcome to cite this catalog and to reach out about data collaboration: email space@aerostratospheric.com or book a 15 minute intro at https://calendly.com/aerostratospheric/15min. The live view of the same commons is xDataHub, our public open atmospheric data dashboard: https://www.midwestsds.com/msds-data-hub.html
+Researchers who need a stable, dated history of UOGW packages for reproducible work are welcome to cite this catalog and to reach out about data collaboration: email space@aerostratospheric.com or book a 15 minute intro at https://calendly.com/aerostratospheric/15min. The live view of the same commons is xDataHub, our public open atmospheric data dashboard: https://www.aerostratospheric.com/msds-data-hub.html
 
 ## Curator
 
 Aerostratospheric / Aerostratospheric  
-https://midwestsds.com/
+https://www.aerostratospheric.com/
